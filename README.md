@@ -18,6 +18,8 @@ Execute Django admin and create details for 10 Orders
 
 # PROGRAM
 # OUTPUT
+<img width="1920" height="1080" alt="Screenshot (18)" src="https://github.com/user-attachments/assets/5291d72f-bf9d-4d17-b3ea-060144da8445" />
+
 Include the screenshot of your admin page.
 
 # RESULT
